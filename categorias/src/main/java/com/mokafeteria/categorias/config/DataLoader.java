@@ -1,8 +1,11 @@
-package com.mokafeteria.categorias;
+package com.mokafeteria.categorias.config;
 
 import org.springframework.boot.CommandLineRunner;
 import org.springframework.context.annotation.Bean;
 import org.springframework.context.annotation.Configuration;
+
+import com.mokafeteria.categorias.model.Categoria;
+import com.mokafeteria.categorias.repository.CategoriaRepository;
 
 import java.util.List;
 

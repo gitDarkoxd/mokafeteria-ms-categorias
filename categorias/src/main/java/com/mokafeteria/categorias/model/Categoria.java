@@ -1,4 +1,4 @@
-package com.mokafeteria.categorias;
+package com.mokafeteria.categorias.model;
 
 import jakarta.persistence.Column;
 import jakarta.persistence.Entity;

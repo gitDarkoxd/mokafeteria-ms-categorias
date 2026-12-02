@@ -1,6 +1,10 @@
-package com.mokafeteria.categorias;
+package com.mokafeteria.categorias.service;
 
 import org.springframework.stereotype.Service;
+
+import com.mokafeteria.categorias.model.Categoria;
+import com.mokafeteria.categorias.repository.CategoriaRepository;
+
 import java.util.List;
 
 @Service
